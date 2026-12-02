@@ -2,6 +2,18 @@
 
 An [Omarchy](https://omarchy.org/) shell bar widget plugin to browse, search, create, and open [Obsidian](https://obsidian.md/) vaults directly from the bar.
 
+![Obsidian Vault Manager bar widget panel](preview.png)
+
+*Dropdown panel anchored to the Omarchy bar showing open status, recent sorting, and quick folder/path actions.*
+
+![Filtering vaults](screenshots/search.png)
+
+*Inline vault search (`/`).*
+
+![Creating or registering a vault](screenshots/add-vault.png)
+
+*In-panel form to create a new vault or register an existing folder (`N`).*
+
 ## Features
 
 - **Auto-detected vault list** — reads vaults from `$XDG_CONFIG_HOME/obsidian/obsidian.json`, `~/.config/obsidian/obsidian.json`, or Flatpak (`~/.var/app/md.obsidian.Obsidian/config/obsidian/obsidian.json`), with an optional custom path override.
