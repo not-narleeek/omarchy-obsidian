@@ -1,0 +1,10 @@
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+*.bak.*
+__pycache__/
+*.pyc
+.vscode/
+.idea/

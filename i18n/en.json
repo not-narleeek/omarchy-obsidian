@@ -1,0 +1,81 @@
+{
+  "panel.title": "Obsidian",
+  "panel.vaultsHeading": "Vaults",
+  "panel.vaultCount": {
+    "one": "%1 vault",
+    "other": "%1 vaults"
+  },
+  "panel.openCount": {
+    "one": "%1 open",
+    "other": "%1 open"
+  },
+  "panel.sortRecent": "Sorted by recent",
+  "panel.sortName": "Sorted by name",
+  "panel.toggleSortToName": "Sort alphabetically (S)",
+  "panel.toggleSortToRecent": "Sort by most recent (S)",
+  "panel.searchPlaceholder": "Filter vaults…",
+  "panel.searchToggle": "Filter vaults (/)",
+  "panel.addVault": "Add new vault (N)",
+  "panel.manageVaults": "Open Obsidian vault manager (M)",
+  "panel.refresh": "Reload vaults (R)",
+  "panel.empty": "No Obsidian vaults found.",
+  "panel.emptyHint": "Press N or click + to create or add a vault.",
+  "panel.noMatches": "No vaults match \"%1\".",
+  "panel.configMissing": "Could not read Obsidian config.",
+  "panel.copiedPath": "Copied path for %1",
+  "panel.addedVault": "Added %1",
+  "add.modeCreate": "Create new",
+  "add.modeExisting": "Existing folder",
+  "add.namePlaceholder": "Vault name…",
+  "add.parentPlaceholder": "Parent folder (e.g. ~/Obsidian)",
+  "add.existingPlaceholder": "Path to existing vault folder…",
+  "add.browseFolder": "Browse folder",
+  "add.browseParentTitle": "Select parent folder for Obsidian vault",
+  "add.browseExistingTitle": "Select existing Obsidian vault folder",
+  "add.createAction": "Create & open",
+  "add.existingAction": "Add & open",
+  "add.cancelAction": "Cancel",
+  "add.working": "Adding…",
+  "add.previewExisting": "Vault: %1",
+  "add.errorInvalidName": "Vault name cannot contain slashes or be . / ..",
+  "add.errorInvalidParent": "Parent folder must be an absolute path.",
+  "add.errorInvalidPath": "Enter a valid absolute folder path.",
+  "add.errorAlreadyExists": "A vault at this path is already registered.",
+  "add.errorNotDirectory": "Folder does not exist.",
+  "add.errorPathIsFile": "A file already exists at that path.",
+  "add.errorMkdirFailed": "Could not create vault folder.",
+  "add.errorConfig": "Could not update obsidian.json.",
+  "add.errorStopTimeout": "Obsidian did not close in time. Close it manually and retry.",
+  "add.errorGeneric": "Could not add vault.",
+  "add.runningNotice": "Obsidian is running and caches its vault list in memory.",
+  "add.runningCreated": "Folder created at %1.",
+  "add.restartAndOpen": "Restart & open",
+  "add.openManager": "Vault manager",
+  "vault.openBadge": "Open",
+  "vault.missingBadge": "Missing",
+  "vault.openFolder": "Open folder for %1 (F)",
+  "vault.copyPath": "Copy path for %1 (C)",
+  "vault.openInObsidian": "Open %1 in Obsidian",
+  "bar.tooltipWithOpen": {
+    "one": "Obsidian · %1 vault (%2 open)",
+    "other": "Obsidian · %1 vaults (%2 open)"
+  },
+  "bar.tooltipCount": {
+    "one": "Obsidian · %1 vault",
+    "other": "Obsidian · %1 vaults"
+  },
+  "bar.tooltipEmpty": "Obsidian · No vaults found",
+  "time.justNow": "just now",
+  "time.minutesAgo": {
+    "one": "%1m ago",
+    "other": "%1m ago"
+  },
+  "time.hoursAgo": {
+    "one": "%1h ago",
+    "other": "%1h ago"
+  },
+  "time.daysAgo": {
+    "one": "%1d ago",
+    "other": "%1d ago"
+  }
+}

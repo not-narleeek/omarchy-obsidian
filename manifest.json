@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.not-narleeek.obsidian-vaults",
+  "name": "Obsidian Vaults",
+  "version": "1.0.0",
+  "author": "not-narleeek",
+  "license": "MIT",
+  "homepage": "https://github.com/not-narleeek/omarchy-obsidian",
+  "description": "Quickly browse, search, create, and open Obsidian vaults from the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Obsidian Vaults",
+    "description": "Quickly open and switch Obsidian vaults from a bar dropdown panel.",
+    "category": "Files",
+    "aliases": [
+      "obsidian",
+      "vault",
+      "vaults",
+      "notes",
+      "markdown"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {
+      "sortBy": "Recent",
+      "showPath": true,
+      "closeOnLaunch": true,
+      "configPath": "",
+      "defaultVaultDir": ""
+    },
+    "schema": [
+      {
+        "key": "sortBy",
+        "type": "enum",
+        "label": "Sort vaults by",
+        "options": [
+          "Recent",
+          "Name"
+        ],
+        "defaultValue": "Recent"
+      },
+      {
+        "key": "showPath",
+        "type": "boolean",
+        "label": "Show vault folder path",
+        "defaultValue": true
+      },
+      {
+        "key": "closeOnLaunch",
+        "type": "boolean",
+        "label": "Close panel after opening a vault",
+        "defaultValue": true
+      },
+      {
+        "key": "configPath",
+        "type": "path",
+        "label": "Custom obsidian.json path",
+        "defaultValue": "",
+        "description": "Optional override. Leave blank to auto-detect ~/.config/obsidian/obsidian.json or Flatpak."
+      },
+      {
+        "key": "defaultVaultDir",
+        "type": "path",
+        "label": "Default folder for new vaults",
+        "defaultValue": "",
+        "description": "Optional. Leave blank to infer from existing vaults (or ~/Obsidian)."
+      }
+    ]
+  }
+}
