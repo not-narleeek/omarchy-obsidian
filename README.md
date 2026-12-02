@@ -1,4 +1,4 @@
-# Obsidian Vaults (`io.github.not-narleeek.obsidian-vaults`)
+# Obsidian Vault Manager (`io.github.not-narleeek.obsidian-vaults`)
 
 An [Omarchy](https://omarchy.org/) shell bar widget plugin to browse, search, create, and open [Obsidian](https://obsidian.md/) vaults directly from the bar.
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "io.github.not-narleeek.obsidian-vaults",
-  "name": "Obsidian Vaults",
+  "name": "Obsidian Vault Manager",
   "version": "1.0.0",
   "author": "not-narleeek",
   "license": "MIT",
@@ -14,7 +14,7 @@
     "barWidget": "Panel.qml"
   },
   "barWidget": {
-    "displayName": "Obsidian Vaults",
+    "displayName": "Obsidian Vault Manager",
     "description": "Quickly open and switch Obsidian vaults from a bar dropdown panel.",
     "category": "Files",
     "aliases": [
